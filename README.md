@@ -1,2 +1,11 @@
-# FamilyHouseDesign
-Design our house removation projects in SketchUp
+# Family House Design
+
+I do a lot of renovations in our house using only my tools, labor and time.
+Of course, kids destroying everything faster than I can fix it. Life :))
+But I generallt do SketchUp design first to understand how good or bad all 
+will looks like at the end.
+
+I'm not profession builder or designer. It is just my hobby and let me to 
+relax and save family budget.
+
+![](Animations.gif)  
