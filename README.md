@@ -37,12 +37,12 @@ relax and save family budget.
 * Electric car charging
 * Mount Rainier view from deck
 * Fruit Trees throughout yard:
-- 2 Apple trees, one being the new cosmic crisp
-- 2 Olive trees
-- 2 Blueberry bushes
-- Grapes
-- Cherry trees
-- Peach tree
+    - 2 Apple trees, one being the new cosmic crisp
+    - 2 Olive trees
+    - 2 Blueberry bushes
+    - Grapes
+    - Cherry trees
+    - Peach tree
 * One block away from large trail system w/ seasonal waterfall
 * Close proximity to I-405, I-90 and 520
 * Minutes to all side roads, Microsoft HQ, DT Bellevue & Factoria
@@ -59,3 +59,14 @@ relax and save family budget.
 ## Plan: 
 1. Entrance shoe storage 
 2. Guest room 
+
+
+---
+### Notes
+* First important detail to remember.
+* Second detail with a [reference link](https://www.markdownguide.org/basic-syntax/).
+---
+
+> [!IMPORTANT]
+> Recombine later before unzipping
+> cat House.zip.part_* > House.skp.zip && unzip House.skp.zip
