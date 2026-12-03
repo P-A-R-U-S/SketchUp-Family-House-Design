@@ -8,4 +8,11 @@ will looks like at the end.
 I'm not profession builder or designer. It is just my hobby and let me to 
 relax and save family budget.
 
-![](Animations.gif)  
+![Alt text|300](Animations.gif)
+![[Animations.gif|300x200]]
+
+Completed:
+1. Office: 
+2. Game Room
+3. Storage 
+4. Small room
